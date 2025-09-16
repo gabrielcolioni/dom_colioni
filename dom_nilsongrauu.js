@@ -4,3 +4,35 @@ let tamanho_rodri= 10
 
 rodr_circulo,addEventListener('dblclick',()=>{
 } 
+
+const rodri_circulo=
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
