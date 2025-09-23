@@ -7,7 +7,6 @@ rodr_circulo,addEventListener('dblclick',()=>{
 
 const rodri_circulo=
 
-
 const form = document.getElementById('text')
 const section = document.getElementById('sc')
 
@@ -22,6 +21,14 @@ form.addEventListener("submit",(event)=>{ Event.preventDefault();
         p.innerText = '<h1> Olá mundo </h1>'
         p.style.display = 'block'
     }
+    const conteiner = document.getElementById('fotos')
+    const imagens = container.getElementsByTaName('img')
+
+    conteiner. addEventListener('click',()=> { 
+        for (let i = 0; i < imagens.length; i ++)
+        imagens [i].src = `baixados(${i+5}).jpg;
+      }
+    });
 
 
 
